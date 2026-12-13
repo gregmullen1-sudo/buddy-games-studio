@@ -1,0 +1,4 @@
+# app-ads.txt for Buddy Games Studio (HexaMerge: Arena, Relic Forge: Match 3)
+# PLACEHOLDER: the Google AdMob publisher ID has not been added yet.
+# When the AdMob account exists, replace the next line with (using the real pub-ID from AdMob > Settings):
+#   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
