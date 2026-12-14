@@ -7,7 +7,10 @@ img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 header.site{background:#0a0c18;border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
-.brand{font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.brand img{width:46px;height:46px}
+h1.hero-logo{margin:4px 0 14px}
+h1.hero-logo img{width:auto;height:250px;max-width:100%}
 nav.top{display:flex;gap:18px;flex-wrap:wrap}
 nav.top a{color:var(--muted);text-decoration:none;font-size:.98rem}
 nav.top a:hover,nav.top a[aria-current]{color:var(--ink)}
@@ -51,4 +54,4 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space
 footer.site a{color:var(--muted)}
 footer.site a:hover{color:var(--ink)}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 16px}
-@media (max-width:520px){h1{font-size:1.6rem}article{padding:20px 16px}.game-head img{width:104px;height:104px;border-radius:24px}}
+@media (max-width:520px){h1{font-size:1.6rem}h1.hero-logo img{height:200px}.brand img{width:40px;height:40px}article{padding:20px 16px}.game-head img{width:104px;height:104px;border-radius:24px}}
