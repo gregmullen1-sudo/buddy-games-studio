@@ -62,6 +62,6 @@ footer.site a:hover{color:var(--ink)}
 .hero h1.hero-logo{margin:0;flex:0 0 auto}
 .slogan{margin:0;display:flex;flex-direction:column;gap:6px}
 .slogan-ga{font-family:"Uncial Antiqua",Georgia,"Times New Roman",serif;font-size:2.6rem;line-height:1.2;color:var(--ink)}
-.slogan-en{color:var(--muted);font-size:1.15rem;letter-spacing:.4px}
-@media (max-width:760px){.hero{flex-direction:column;align-items:flex-start;gap:10px}.slogan-ga{font-size:1.9rem}}
-@media (max-width:520px){.slogan-ga{font-size:6.2vw;white-space:nowrap}.slogan-en{font-size:1rem}}
+.slogan-en{color:var(--ink);font-size:2.6rem;line-height:1.2;letter-spacing:.4px;font-weight:500}
+@media (max-width:760px){.hero{flex-direction:column;align-items:flex-start;gap:10px}.slogan-ga{font-size:1.9rem}.slogan-en{font-size:1.9rem}}
+@media (max-width:520px){.slogan-ga{font-size:6.2vw;white-space:nowrap}.slogan-en{font-size:6.2vw;white-space:nowrap}}
