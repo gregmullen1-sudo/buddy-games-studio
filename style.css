@@ -55,3 +55,13 @@ footer.site a{color:var(--muted)}
 footer.site a:hover{color:var(--ink)}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 16px}
 @media (max-width:520px){h1{font-size:1.6rem}h1.hero-logo img{height:200px}.brand img{width:40px;height:40px}article{padding:20px 16px}.game-head img{width:104px;height:104px;border-radius:24px}}
+
+/* Studio slogan (preview) */
+@font-face{font-family:"Uncial Antiqua";src:url("assets/fonts/UncialAntiqua-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+.hero{display:flex;align-items:center;gap:36px;flex-wrap:wrap;margin:4px 0 14px}
+.hero h1.hero-logo{margin:0;flex:0 0 auto}
+.slogan{margin:0;display:flex;flex-direction:column;gap:6px}
+.slogan-ga{font-family:"Uncial Antiqua",Georgia,"Times New Roman",serif;font-size:2.6rem;line-height:1.2;color:var(--ink)}
+.slogan-en{color:var(--muted);font-size:1.15rem;letter-spacing:.4px}
+@media (max-width:760px){.hero{flex-direction:column;align-items:flex-start;gap:10px}.slogan-ga{font-size:1.9rem}}
+@media (max-width:520px){.slogan-ga{font-size:6.2vw;white-space:nowrap}.slogan-en{font-size:1rem}}
