@@ -90,3 +90,8 @@ article h3{font-size:1.05rem;margin:18px 0 4px}
 .soon{color:var(--soon);font-weight:600}
 @media (max-width:640px){header.site .wrap{flex-wrap:wrap;gap:8px 12px}nav.top{gap:6px 16px}nav.top a{font-size:.95rem}}
 @media (max-width:380px){nav.top{width:100%;justify-content:space-between}}
+
+/* Donegal coast photo on About */
+figure.coast{margin:18px 0 6px;max-width:100%}
+figure.coast img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+figure.coast figcaption{margin-top:6px;color:var(--muted);font-size:.85rem}
