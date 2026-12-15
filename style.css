@@ -95,3 +95,30 @@ article h3{font-size:1.05rem;margin:18px 0 4px}
 figure.coast{margin:18px 0 6px;max-width:100%}
 figure.coast img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 figure.coast figcaption{margin-top:6px;color:var(--muted);font-size:.85rem}
+
+/* Professional refresh (15 Dec 2026): App Store badges, featured live games, coming soon row */
+.appstore-badge{display:inline-block;padding:10px;line-height:0;border-radius:8px}
+.appstore-badge img{display:block;width:120px;height:40px}
+.appstore-badge:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.stores .appstore-badge{align-self:center;margin:-10px 0}
+.section-h{font-size:1.45rem;margin:28px 0 16px}
+.live-games{display:flex;flex-direction:column;gap:22px}
+.feature{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.feature-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#0a0c18}
+.feature-shots img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.feature-info{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:14px 18px}
+.feature-title{display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none;flex:1;min-width:240px}
+.feature-title img{width:72px;height:72px;border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.feature-title h3{margin:0 0 2px;font-size:1.25rem}
+.feature-title p{margin:0;color:var(--muted);font-size:.95rem}
+.feature-title:hover h3{color:#b3a6ff}
+.soon-row{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.soon-tile a,.soon-tile div{display:block;height:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 10px 14px;text-align:center;color:inherit;text-decoration:none}
+.soon-tile a:hover{border-color:var(--accent)}
+.soon-tile img{width:96px;height:96px;border-radius:22px;margin:0 auto 10px}
+.soon-tile h3{font-size:1rem;margin:0 0 6px;line-height:1.3}
+.soon-tag{display:inline-block;color:var(--soon);font-size:.82rem;font-weight:600}
+@media (max-width:760px){.feature-shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}.feature-shots img{flex:0 0 78%;scroll-snap-align:start}.feature-info{padding:12px 14px}.soon-row{grid-template-columns:repeat(2,1fr)}}
+.nf{text-align:center;max-width:640px;margin:20px auto;padding:36px 24px}
+.nf .code{font-size:3.4rem;font-weight:800;color:var(--accent);margin:0;line-height:1}
+.nf .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
