@@ -122,3 +122,4 @@ figure.coast figcaption{margin-top:6px;color:var(--muted);font-size:.85rem}
 .nf{text-align:center;max-width:640px;margin:20px auto;padding:36px 24px}
 .nf .code{font-size:3.4rem;font-weight:800;color:var(--accent);margin:0;line-height:1}
 .nf .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.press-games .appstore-badge{padding:0 10px;margin:-6px 0}
