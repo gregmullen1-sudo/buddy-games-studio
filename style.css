@@ -131,3 +131,12 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .btn:focus-visible{outline-color:#ffffff}
 .feature-text{min-width:0}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.card:hover{transform:none}}
+
+/* Gameplay clips (15 Dec 2026): real play recorded from the iOS builds */
+.trailer-wrap{position:relative;margin:0 0 20px;background:#0a0c18;border:1px solid var(--line);border-radius:12px;overflow:hidden;max-width:960px}
+.trailer-wrap video,video.trailer{display:block;width:100%;height:auto;background:#0a0c18}
+.trailer-wrap figcaption{padding:8px 12px;color:var(--muted);font-size:.9rem}
+.trailer-toggle{position:absolute;right:10px;top:10px;background:rgba(10,12,24,.8);color:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer}
+.feature-shots .trailer-wrap{margin:0;border:0;border-radius:0;max-width:none;grid-column:span 1}
+.feature-shots .trailer-wrap video{height:100%;object-fit:cover;aspect-ratio:16/9}
+@media (max-width:760px){.feature-shots .trailer-wrap{flex:0 0 78%;scroll-snap-align:start}}
