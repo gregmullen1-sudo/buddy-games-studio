@@ -123,3 +123,11 @@ figure.coast figcaption{margin-top:6px;color:var(--muted);font-size:.85rem}
 .nf .code{font-size:3.4rem;font-weight:800;color:var(--accent);margin:0;line-height:1}
 .nf .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
 .press-games .appstore-badge{padding:0 10px;margin:-6px 0}
+
+/* Accessibility: skip link, visible focus, reduced motion */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#ffd166;color:#0e1020;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid #ffd166;outline-offset:3px;border-radius:4px}
+.btn:focus-visible{outline-color:#ffffff}
+.feature-text{min-width:0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.card:hover{transform:none}}
