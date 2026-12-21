@@ -141,3 +141,53 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .feature-shots .trailer-wrap{margin:0;border:0;border-radius:0;max-width:none;grid-column:span 1}
 .feature-shots .trailer-wrap video{height:100%;object-fit:cover;aspect-ratio:16/9}
 @media (max-width:760px){.feature-shots .trailer-wrap{flex:0 0 78%;scroll-snap-align:start}}
+/* Top-right Apps / Games CTA button & itch.io store links (21 Dec 2026) */
+nav.top a.nav-cta{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;border-radius:999px;background:linear-gradient(135deg,#8f7bff,#6c56f5);color:#0e1020;font-weight:700;font-size:.94rem;letter-spacing:.2px;text-decoration:none;box-shadow:0 4px 14px rgba(143,123,255,.32);transition:transform .15s,filter .15s,box-shadow .15s}
+nav.top a.nav-cta:hover{color:#0e1020;filter:brightness(1.08);transform:translateY(-1px);box-shadow:0 6px 18px rgba(143,123,255,.45)}
+nav.top a.nav-cta:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+
+.feature-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.itch-badge{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 15px;border-radius:8px;border:1px solid #484f80;background:var(--panel2);color:var(--ink);font-size:.88rem;font-weight:700;text-decoration:none;white-space:nowrap;transition:border-color .15s,background .15s,transform .15s}
+.itch-badge:hover{border-color:var(--accent);background:#282d56;color:#fff;transform:translateY(-1px)}
+.itch-dot{width:8px;height:8px;border-radius:50%;background:#fa5c5c;flex:0 0 auto}
+
+.soon-row{grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:16px}
+.soon-card{display:flex;flex-direction:column;align-items:center;height:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 12px 14px;text-align:center;color:inherit;transition:border-color .15s}
+.soon-card:hover{border-color:var(--accent)}
+.soon-tile--featured .soon-card{border-color:rgba(143,123,255,.65);background:linear-gradient(180deg,#1d2140 0%,var(--panel) 100%)}
+.soon-link{display:block;color:inherit;text-decoration:none}
+.soon-link:hover h3{color:#b3a6ff}
+.soon-tag{display:inline-block;margin-top:auto;padding:3px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--soon);font-size:.76rem;font-weight:600}
+.itch-pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:10px;padding:6px 12px;border-radius:999px;background:rgba(143,123,255,.16);border:1px solid rgba(143,123,255,.5);color:#dcd6ff;font-size:.8rem;font-weight:700;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.itch-pill:hover{background:var(--accent);border-color:var(--accent);color:#0e1020}
+
+/* Dedicated Apps page (/apps/) */
+.apps-hero{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:10px 0 22px;border-bottom:1px solid var(--line);margin-bottom:26px}
+.apps-hero-main{max-width:740px}
+.apps-eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;padding:4px 12px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:#dcd6ff;font-size:.82rem;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
+.apps-hero h1{font-size:2.35rem;margin:0 0 10px;line-height:1.15;letter-spacing:-.01em}
+.apps-tagline{margin:0 0 16px;color:var(--ink);font-size:1.12rem;line-height:1.5;max-width:680px}
+.apps-pillars{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.apps-pillars li{padding:5px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:.85rem;font-weight:600}
+.apps-count{display:flex;flex-direction:column;align-items:flex-end;gap:4px;padding:14px 18px;border-radius:14px;background:var(--panel);border:1px solid var(--line);min-width:160px}
+.apps-count strong{font-size:1.75rem;line-height:1;color:#fff}
+.apps-count span{font-size:.85rem;color:var(--muted)}
+
+.apps-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.app-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .16s,border-color .16s,box-shadow .16s}
+.app-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 28px rgba(0,0,0,.38)}
+.app-cover-wrap{position:relative;background:#0a0c18;aspect-ratio:630/500;overflow:hidden;border-bottom:1px solid var(--line)}
+.app-cover-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.app-cat{display:inline-block;align-self:flex-start;margin:0 0 8px;padding:3px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:#dcd6ff;font-size:.74rem;font-weight:700;letter-spacing:.25px}
+.app-body{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}
+.app-body h2{font-size:1.22rem;margin:0 0 8px;line-height:1.25;color:#fff}
+.app-body p{margin:0 0 18px;color:var(--muted);font-size:.94rem;line-height:1.5;flex:1}
+.app-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid var(--line)}
+.app-price{display:flex;flex-direction:column;line-height:1.1}
+.app-price strong{font-size:1.28rem;font-weight:800;color:var(--soon)}
+.app-price span{font-size:.74rem;color:var(--muted);margin-top:2px}
+.app-buy{display:inline-flex;align-items:center;justify-content:center;padding:9px 15px;border-radius:10px;background:var(--accent);color:#0e1020;font-size:.88rem;font-weight:800;text-decoration:none;white-space:nowrap;transition:filter .15s,transform .15s}
+.app-buy:hover{filter:brightness(1.1);transform:translateY(-1px);color:#0e1020}
+
+@media (max-width:980px){.apps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.apps-grid{grid-template-columns:1fr}.apps-hero h1{font-size:1.85rem}.apps-count{align-items:flex-start;width:100%}}
