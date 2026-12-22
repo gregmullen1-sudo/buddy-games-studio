@@ -617,13 +617,13 @@ a.feature-title:hover h3{color:var(--accent-soft)}
 .shots figcaption{padding:8px 12px;color:var(--muted);font-size:.9rem}
 .stores{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 20px;align-items:center}
 .store{
-  display:inline-flex;flex-direction:column;min-width:190px;
-  padding:10px 20px;border:1px solid #3a4068;border-radius:12px;
-  background:var(--panel2);color:var(--ink);cursor:default;
+  display:inline-flex;align-items:center;gap:8px;min-height:40px;
+  padding:6px 14px;border:1px solid #3a4068;border-radius:10px;
+  background:var(--panel2);color:var(--ink);cursor:default;line-height:1.2;
 }
-.store .s1{font-size:.78rem;color:var(--muted)}
-.store .s2{font-size:1.15rem;font-weight:600}
-.store .s3{font-size:.8rem;color:var(--soon);font-weight:600;letter-spacing:.3px}
+.store .s1{font-size:.74rem;color:var(--muted)}
+.store .s2{font-size:.9rem;font-weight:700}
+.store .s3{font-size:.74rem;color:var(--soon);font-weight:700;letter-spacing:.2px;padding:2px 8px;border-radius:999px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.35)}
 
 /* Text / Prose Pages (About, Press, Support, Privacy, 404) — NEVER collides with .feature */
 main .wrap > article:not(.feature){
@@ -646,9 +646,13 @@ main .wrap > article:not(.feature) ul{padding-left:22px}
 .facts th{color:var(--muted);font-weight:600;width:32%}
 .press-logo{width:200px;height:auto}
 .press-games{list-style:none;padding:0}
-.press-games li{display:flex;align-items:center;gap:12px;padding:8px 0;flex-wrap:wrap}
-.press-games img{width:44px;height:44px;border-radius:10px}
-.press-games .appstore-badge{padding:0 10px;margin:-6px 0}
+.press-games li{display:flex;align-items:center;gap:12px;padding:10px 0;flex-wrap:wrap;border-bottom:1px solid rgba(36,41,70,.65)}
+.press-games li:last-child{border-bottom:none}
+.press-games > li > img{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:0 0 44px}
+.press-games .appstore-badge{padding:0;margin:0}
+.press-games .appstore-badge img{width:auto;height:36px;border-radius:0}
+.press-games .itch-badge{height:36px;font-size:.82rem;padding:0 12px}
+.press-games .status-badge{height:32px;font-size:.78rem;padding:0 10px}
 
 figure.coast{margin:20px 0 6px;max-width:100%}
 figure.coast img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
@@ -670,6 +674,8 @@ main .wrap > article.nf{text-align:center;max-width:640px;margin:24px auto;paddi
   .feature-shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
   .feature-shots img,.feature-shots .trailer-wrap{flex:0 0 78%;scroll-snap-align:start}
   .feature-info{padding:14px 16px}
+  .feature-title{align-items:flex-start}
+  .pill{border-radius:10px}
   .info-grid{grid-template-columns:1fr}
 }
 @media (max-width:640px){
@@ -689,4 +695,5 @@ main .wrap > article.nf{text-align:center;max-width:640px;margin:24px auto;paddi
   .slogan-ga,.slogan-en{font-size:5.4vw;white-space:normal;line-height:1.15}
   .brand img{width:40px;height:40px}
   .game-head img{width:104px;height:104px;border-radius:24px}
+  .feature-title img{width:56px;height:56px;flex:0 0 56px;border-radius:13px}
 }
