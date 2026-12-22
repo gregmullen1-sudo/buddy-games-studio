@@ -191,3 +191,35 @@ nav.top a.nav-cta:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
 
 @media (max-width:980px){.apps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.apps-grid{grid-template-columns:1fr}.apps-hero h1{font-size:1.85rem}.apps-count{align-items:flex-start;width:100%}}
+
+/* Flagship releases & native iOS apps (22 Dec 2026) */
+.flagship-games{margin-top:8px}
+.feature--flagship{border-color:rgba(143,123,255,.55);box-shadow:0 10px 30px rgba(0,0,0,.32)}
+.feature-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:#dcd6ff;font-size:.76rem;font-weight:600;line-height:1.3}
+.pill--price{border-color:rgba(255,209,102,.45);color:var(--soon)}
+.status-badge{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:10px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.45);color:var(--soon);font-size:.86rem;font-weight:700;white-space:nowrap}
+.apps-banner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:28px 0 12px;padding:20px 24px;border-radius:16px;background:linear-gradient(135deg,rgba(143,123,255,.16),rgba(30,34,64,.92));border:1px solid rgba(143,123,255,.45)}
+.apps-banner h2{margin:0 0 6px;font-size:1.3rem;color:#fff}
+.apps-banner p{margin:0;color:var(--muted);max-width:640px;font-size:.96rem}
+
+.apps-section{margin-top:26px}
+.apps-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.apps-section-head h2{margin:0;font-size:1.45rem;color:#fff}
+.apps-section-sub{margin:0;color:var(--muted);font-size:.94rem}
+.ios-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ios-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;transition:transform .16s,border-color .16s,box-shadow .16s}
+.ios-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 28px rgba(0,0,0,.38)}
+.ios-card-top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.ios-icon{width:72px;height:72px;flex:0 0 72px;border-radius:17px;box-shadow:0 6px 18px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.08)}
+.ios-head-text{min-width:0;flex:1}
+.ios-head-text h3{margin:4px 0 0;font-size:1.08rem;line-height:1.25;color:#fff}
+.ios-status{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.4);color:var(--soon);font-size:.7rem;font-weight:700;letter-spacing:.2px}
+.ios-desc{margin:0 0 16px;color:var(--muted);font-size:.92rem;line-height:1.5;flex:1}
+.ios-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.ios-links{display:flex;align-items:center;gap:12px;font-size:.82rem}
+.ios-links a{color:var(--muted);text-decoration:none;font-weight:600}
+.ios-links a:hover{color:#fff;text-decoration:underline}
+
+@media (max-width:980px){.ios-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.ios-grid{grid-template-columns:1fr}.apps-banner{padding:18px}}
