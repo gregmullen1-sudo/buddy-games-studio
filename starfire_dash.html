@@ -76,5 +76,28 @@
   <div class="flinks"><a href="/">Games</a> <a href="/apps/">Apps</a> <a href="/about.html">About</a> <a href="/press.html">Press</a> <a href="/support.html">Support</a> <a href="/privacy.html">Privacy policies</a></div>
   <div>&copy; 2026 Buddy Games Studio Limited &middot; <a href="mailto:greg@buddygamesstudio.ie">greg@buddygamesstudio.ie</a></div>
 </div></footer>
+<script>
+(function () {
+  if (location.origin !== "https://buddygamesstudio.ie" || navigator.webdriver) return;
+  try {
+    var ref = "";
+    if (document.referrer) {
+      try {
+        var u = new URL(document.referrer);
+        ref = (u.protocol === "https:" || u.protocol === "http:") ? u.origin : "scheme:" + u.protocol.replace(/:$/, "");
+      } catch (e) { ref = "scheme:unknown"; }
+    }
+    fetch("https://bgs-site-stats.buddygames-studio.workers.dev/collect", {
+      method: "POST",
+      mode: "cors",
+      credentials: "omit",
+      referrerPolicy: "no-referrer",
+      keepalive: true,
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
+      body: JSON.stringify({ path: location.pathname.slice(0, 200), referrer: ref })
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
