@@ -34,3 +34,8 @@
 .bd-interest :focus-visible,.bd-more:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
 .bd-page .game-head img{object-fit:contain}
 @media(max-width:520px){.bd-interest{padding:12px}.bd-page .game-head .txt{min-width:0}.bd-page .game-head{gap:14px}.bd-page h1{font-size:1.7rem}}
+.desc .bd-content ul{padding-left:23px;list-style:disc}
+.desc .bd-content li::before{content:none!important;display:none!important}
+.bd-content .bd-avail a{margin-left:6px}
+.game-head,.bd-interest,[data-details]{scroll-margin-top:100px}
+@media(max-width:520px){.bd-interest--compact{padding:8px 6px}.bd-vote-row{gap:4px 6px}}
